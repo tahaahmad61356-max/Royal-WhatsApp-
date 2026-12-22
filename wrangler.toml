@@ -1,0 +1,4 @@
+
+name = "royal-message-bridge"
+main = "server.js"
+compatibility_date = "2026-12-22"
